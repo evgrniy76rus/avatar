@@ -1,0 +1,54 @@
+/* .nuevoEstilo {
+  background-color: rgb(83, 55, 206);
+  color: rgb(130, 124, 218);
+} */
+body {
+  background-color: #f4f6f8 !important; /* цвет фона всего тела */
+  color: #1a1a1a;
+}
+header h1 img {
+  width: 500px;
+  height: 70px;
+}
+main {
+  background-color: #f4f6f8;
+
+  font-family: "Roboto", sans-serif;
+}
+main h1 {
+  color: #0a0f2c;
+}
+main h2 {
+  color: #0a0f2c;
+}
+
+main p {
+  color: #1a1a1a;
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  margin: 5%;
+}
+
+.Actores {
+  color: blue;
+}
+.nombre {
+  color: #8e44ad;
+  font-size: 36px;
+  font-weight: bold; /* Сделать жирным */
+}
+.foto {
+  display: inline-block;
+  vertical-align: top;
+
+  margin: 10px;
+}
+
+.foto img {
+  display: block;
+  margin: 0 auto;
+}
+
+.foto p {
+  text-align: center;
+}

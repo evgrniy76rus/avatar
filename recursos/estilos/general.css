@@ -1,0 +1,124 @@
+* {
+  margin: 0px;
+  padding: 0;
+  color: #00eaff;
+}
+body {
+  background-color: #0a0f2c; /* цвет фона всего тела */
+  color: white;
+  font-family: "Orbitron", sans-serif; /* шрифты цсс */
+  font-optical-sizing: 50; /* шрифты цсс */
+  font-weight: 900; /* шрифты цсс */
+  font-style: normal; /* шрифты цсс */
+  text-align: center; /* сдвинуть текст по центру */
+  font-size: 30px; /* увеличить шрифт */
+  padding: 0px 0px; /* внутренние отступы, смещение к центру */
+}
+header {
+  background-color: #0a0f2c;
+}
+header nav a {
+  padding: 0px 15px;
+  padding-top: 30px;
+}
+header h1 img {
+  margin-top: 10px;
+  width: 500px;
+  height: 100px;
+}
+main div video {
+  width: 100%;
+  margin: 0 0px;
+
+  height: 600px;
+  overflow: hidden;
+  object-fit: cover;
+}
+section {
+  display: flex;
+  align-items: center;
+}
+section img {
+  margin: 30px;
+  width: 470px;
+}
+section div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 600px;
+  margin: auto;
+}
+section p {
+  text-align: center;
+  max-width: 800px;
+  font-size: 22px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  padding: 10px 0px;
+}
+footer p {
+  font-size: 12px;
+  color: white;
+}
+footer div a img {
+  margin: 0 50px;
+  width: 30px;
+}
+.trailer {
+  color: rgb(236, 11, 41);
+  padding: 10px 20px;
+}
+/*     eticeta           = mismo nombre 
+    clase (clas)         = .  gruppo elementos
+    indificadores (id)   = #  unico        */
+
+/* main h1 {
+  text-align: center;
+}
+main p {
+  color: #00eaff;
+  text-align: center;
+}
+main p a {
+  margin: 0 30px;
+} */
+
+/* 
+  
+  height: 50px;
+}
+ */
+/* video {
+  width: 100%;
+} */
+
+/* цвет надписей */
+
+/* a {
+  color: white;
+  margin-right: 90px; /* цвет ссылки 
+} */
+/* main {
+  background-color: blueviolet;
+} */
+/* .naranja {
+  background-color: orange;
+} */
+/* #rojito {
+  background-color: red;
+} */
+/* #verdecito {
+  background-color: green;
+} */
+/* .tarjeta {
+  width: 50vw; /* 50% de pantalla/ventana */
+/* } */
+
+/* #otroConMasPrioridad {
+  background-color: rgb(161, 105, 105);
+  color: rgb(73, 73, 10); 
+} */
